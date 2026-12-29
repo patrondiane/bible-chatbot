@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parole & Paix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">✦</div>
+        <div>
+          <h1>Parole & Paix</h1>
+          <span>Un espace de foi et d'écoute</span>
+        </div>
+      </div>
+
+      <button class="new-chat" id="newChat">
+        <span>＋</span> Nouvelle conversation
+      </button>
+
+      <div class="sidebar-section">
+        <p class="section-label">ESPACE PERSONNEL</p>
+        <button class="side-link active">
+          <span>◷</span> Ma conversation
+        </button>
+        <button class="side-link" id="showThemes">
+          <span>♡</span> Mes thèmes
+        </button>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="sidebar-quote">
+          <span class="quote-symbol">“</span>
+          <p>Je vous laisse la paix, je vous donne ma paix.</p>
+          <small>Jean 14:27</small>
+        </div>
+        <div class="profile">
+          <div class="profile-avatar">P</div>
+          <div>
+            <strong>Mon espace</strong>
+            <span>Cheminer à mon rythme</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="mobile-brand">✦ Parole & Paix</div>
+        <span class="topbar-note"><span class="status-dot"></span> Un espace pour déposer ce que tu ressens</span>
+        <button class="topbar-button" id="clearChat">Effacer</button>
+      </header>
+
+      <section class="conversation" id="conversation">
+        <div class="welcome" id="welcome">
+          <div class="welcome-symbol">
+            <span>✦</span>
+          </div>
+          <p class="eyebrow">BIENVENUE DANS TON ESPACE DE PAIX</p>
+          <h2>Dépose ici ce que tu as<br>sur le <em>cœur.</em></h2>
+          <p class="welcome-description">
+            Un espace bienveillant pour exprimer tes émotions,
+            méditer la Parole et trouver un peu de paix, un pas à la fois.
+          </p>
+
+          <div class="suggestions">
+            <button class="suggestion-card" data-message="Je me sens triste aujourd'hui.">
+              <span class="suggestion-icon">☁</span>
+              <strong>Traverser une épreuve</strong>
+              <small>Quand le cœur est lourd</small>
+            </button>
+            <button class="suggestion-card" data-message="J'ai peur de l'avenir.">
+              <span class="suggestion-icon">☼</span>
+              <strong>Retrouver la paix</strong>
+              <small>Quand l'inquiétude prend place</small>
+            </button>
+            <button class="suggestion-card" data-message="Je me sens seule et abandonnée.">
+              <span class="suggestion-icon">♡</span>
+              <strong>Ne plus se sentir seule</strong>
+              <small>Se rappeler que Dieu est présent</small>
+            </button>
+            <button class="suggestion-card" data-message="Je souhaite renforcer ma foi.">
+              <span class="suggestion-icon">✧</span>
+              <strong>Renforcer sa foi</strong>
+              <small>Avancer dans sa relation avec Dieu</small>
+            </button>
+          </div>
+        </div>
+
+        <div class="messages" id="messages"></div>
+      </section>
+
+      <footer class="composer-area">
+        <div class="composer">
+          <textarea id="messageInput" rows="1" placeholder="Écris ce que tu as sur le cœur..."></textarea>
+          <button id="sendButton" aria-label="Envoyer">
+            <span>↑</span>
+          </button>
+        </div>
+        <p class="composer-note">
+          Prends ton temps. Tu peux écrire librement, sans jugement.
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
